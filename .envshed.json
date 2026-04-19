@@ -1,0 +1,17 @@
+{
+  "org": "acme",
+  "project": "platform",
+  "defaultEnv": "development",
+  "workspaces": {
+    "apps/api": {
+      "project": "platform-api"
+    },
+    "apps/web": {
+      "project": "platform-web"
+    },
+    "packages/auth": {
+      "project": "platform-auth",
+      "file": ".env.local"
+    }
+  }
+}

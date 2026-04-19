@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.next/
+.turbo/
+*.tsbuildinfo
+next-env.d.ts
+
+# env files — committed examples live at .env.example
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# logs + os cruft
+*.log
+.DS_Store
